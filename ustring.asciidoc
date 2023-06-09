@@ -1,0 +1,3 @@
+identifier	ustring.h
+	The origin of the current name: to avoid conflicting with string.h, the name is made of UniSym and String.
+	The range of the document: Constant operation for objects in the memory or what is reflected to memory.
