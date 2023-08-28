@@ -139,7 +139,7 @@
     </tr>	
 </table>
 
-`RFE221530`のHaruno replace `PUSHAD` and `POPAD` to meet 8086 mode;
+`RFE221530`のArinaMgk replace `PUSHAD` and `POPAD` to meet 8086 mode;
 
 
 ---
